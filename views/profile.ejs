@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Profile - <%= username %></title>
+</head>
+<body>
+
+    <h1>Welcome, <%= username %>!</h1>
+    <p>This is your profile page.</p>
+    <p>You are now Logged in as: <strong><%= username %></strong></p>
+
+    <p>Your profile URL is: /user/<%= username %></p>
+
+    <br>
+    <a href="/login">Logout (go back to login)</a>
+    <br>
+    <a href="/">Go back to home</a>
+
+</body>
+</html>

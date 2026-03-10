@@ -1,0 +1,13 @@
+{
+  "name": "login-signup-app",
+  "version": "1.0.0",
+  "description": "a simple login and signup app i made for the assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2"
+  }
+}

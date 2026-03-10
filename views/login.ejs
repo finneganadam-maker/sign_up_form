@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+</head>
+<body>
+
+    <h1>Login</h1>
+
+    <% if (message) { %>
+        <p style="color: red;"><%= message %></p>
+    <% } %>
+
+    <form action="/login" method="POST">
+
+        <label>Username:</label>
+        <br>
+        <input type="text" name="username">
+        <br><br>
+
+        <label>Password:</label>
+        <br>
+        <input type="password" name="password">
+        <br><br>
+
+        <button type="submit">Login</button>
+
+    </form>
+
+    <br>
+    <a href="/signup">You don't have an account? Sign up here</a>
+    <br>
+    <a href="/">Go back to Home</a>
+
+</body>
+</html>
